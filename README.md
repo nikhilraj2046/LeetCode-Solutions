@@ -29,6 +29,7 @@
 | [0682-baseball-game](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [0766-toeplitz-matrix](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0766-toeplitz-matrix) |
 | [0896-monotonic-array](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0896-monotonic-array) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -533,6 +534,7 @@
 | [0073-set-matrix-zeroes](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [0766-toeplitz-matrix](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0766-toeplitz-matrix) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
