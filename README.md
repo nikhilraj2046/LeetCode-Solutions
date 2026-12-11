@@ -283,6 +283,7 @@
 | [2301-match-substring-after-replacement](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -394,6 +395,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
