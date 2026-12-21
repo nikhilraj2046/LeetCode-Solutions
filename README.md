@@ -634,4 +634,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
