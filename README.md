@@ -550,6 +550,7 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
