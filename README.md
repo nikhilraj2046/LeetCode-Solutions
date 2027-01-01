@@ -334,6 +334,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0268-missing-number](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0450-delete-node-in-a-bst](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -643,4 +644,8 @@
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0181-employees-earning-more-than-their-managers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nikhilraj2046/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
